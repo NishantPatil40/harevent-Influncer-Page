@@ -79,7 +79,7 @@ function Dashboard(){
  <section className="panel table-panel"><div className="panel-head"><div><h3>Recent referred vendors</h3><p>Latest verified vendor attributions</p></div><NavLink to="/referrals" className="text-link">View all vendors <ChevronRight size={14}/></NavLink></div><DataTable headers={["Vendor","Referred by","Referral code","Registration date","Status"]} rows={vendors.slice(0,4).map(v=>[<b>{v.name}</b>,v.influencer,v.code,v.date,<Status value={v.status}/>])}/></section>
  </>;
 }
-function Status({value}:{value:string}){const cls=value.toLowerCase().replaceAll(" ","-");return <span className={`status ${cls}`}>{value}</span>}
+function Status({value}:{value:string}){const cls=value.toLowerCase().replace(" ","-");return <span className={`status ${cls}`}>{value}</span>}
 function DataTable({headers,rows}:{headers:string[];rows:any[][]}){return <div className="table-scroll"><table><thead><tr>{headers.map(h=><th key={h}>{h}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{r.map((c,j)=><td key={j}>{c}</td>)}</tr>)}</tbody></table>{rows.length===0&&<div className="empty-state">No records found.</div>}</div>}
 function SearchToolbar({search,setSearch,placeholder="Search records...",children}:{search:string;setSearch:(v:string)=>void;placeholder?:string;children?:any}){return <div className="list-toolbar"><div className="search-field"><Search size={16}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder={placeholder}/></div><button className="filter-btn"><Filter size={15}/>Filters</button>{children}</div>}
 function Influencers(){
