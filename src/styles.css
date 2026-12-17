@@ -5,3 +5,1043 @@
 @media(max-width:800px){.sidebar{transform:translateX(-100%);width:252px!important;transition:transform .2s}.sidebar.mobile-open{transform:translateX(0)}.main-area,.sidebar.collapsed~.main-area{margin-left:0}.mobile-close,.menu-btn{display:grid}.collapse-btn{display:none}.topbar{height:58px;padding:0 14px}.top-search{display:none}.page-wrap{padding:22px 14px 30px}.charts-grid,.lower-charts{grid-template-columns:1fr}.page-head h1{font-size:21px}.footer{padding:14px}.summary-strip{gap:12px;flex-wrap:wrap}.rule-form{align-items:stretch;flex-direction:column}.rule-form>div{width:100%}}
 @media(max-width:520px){.stats-grid,.compact-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat-card{padding:12px;min-height:125px}.stat-value{font-size:18px}.page-head{align-items:flex-start;flex-direction:column}.page-head .primary-btn{align-self:flex-start}.toolbar{align-items:flex-start;gap:10px;flex-direction:column}.toolbar-actions{width:100%}.report-grid{grid-template-columns:1fr}.search-field{width:100%;flex:1}.list-toolbar{flex-wrap:wrap}.list-toolbar .filter-btn{display:none}.footer{gap:8px;flex-direction:column}.status-legend{grid-template-columns:repeat(3,1fr)}}
 @media print{.sidebar,.topbar,.footer,.primary-btn,.toolbar-actions{display:none!important}.main-area{margin:0!important}.page-wrap{padding:0}.panel,.stat-card{break-inside:avoid}}
+
+/* ============================================
+   HAREVENT INFLUENCER DASHBOARD
+   READABLE FONT + RESPONSIVE DESIGN
+============================================ */
+
+/* GLOBAL SETTINGS */
+:root {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #182235;
+}
+
+/* SIDEBAR */
+.brand b {
+  font-size: 18px;
+}
+
+.brand small {
+  font-size: 11px;
+}
+
+.workspace {
+  font-size: 13px;
+}
+
+.nav-group > p {
+  font-size: 11px;
+}
+
+.nav-link {
+  min-height: 46px;
+  height: auto;
+  font-size: 14px;
+  padding: 10px 12px;
+}
+
+.sidebar-help b {
+  font-size: 14px;
+}
+
+.sidebar-help span,
+.sidebar-help button {
+  font-size: 12px;
+}
+
+.user-mini b {
+  font-size: 13px;
+}
+
+.user-mini span {
+  font-size: 12px;
+}
+
+/* TOP NAVBAR */
+.topbar {
+  min-height: 68px;
+}
+
+.crumb {
+  font-size: 13px;
+}
+
+.top-search input {
+  font-size: 14px;
+}
+
+/* PAGE HEADINGS */
+.page-head h1 {
+  font-size: clamp(25px, 2vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+.page-head p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.eyebrow {
+  font-size: 12px;
+}
+
+/* BUTTONS */
+.primary-btn {
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: 14px;
+}
+
+.filter-btn {
+  min-height: 42px;
+  padding: 9px 14px;
+  font-size: 13px;
+}
+
+/* DASHBOARD STATISTICS */
+.stats-grid {
+  gap: 16px;
+}
+
+.stat-card {
+  min-height: 145px;
+  padding: 19px;
+}
+
+.stat-label {
+  font-size: 13px;
+}
+
+.stat-value {
+  font-size: 26px;
+}
+
+.stat-foot {
+  font-size: 12px;
+}
+
+/* CHARTS AND PANELS */
+.panel-head h3 {
+  font-size: 17px;
+}
+
+.panel-head p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.chart-legend {
+  font-size: 12px;
+}
+
+.donut-center b {
+  font-size: 26px;
+}
+
+.donut-center span {
+  font-size: 12px;
+}
+
+/* TABLES */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  font-size: 12px;
+  padding: 15px 16px;
+  white-space: nowrap;
+}
+
+td {
+  font-size: 13px;
+  padding: 15px 16px;
+  line-height: 1.5;
+}
+
+td b {
+  font-weight: 700;
+}
+
+.status {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* SEARCH AND FILTERS */
+.search-field {
+  min-height: 43px;
+}
+
+.search-field input,
+.select-filter {
+  font-size: 13px;
+}
+
+/* FORMS */
+input,
+select,
+textarea {
+  font-size: 14px;
+}
+
+.rule-form label,
+.login-card label {
+  font-size: 14px;
+}
+
+.login-card input {
+  min-height: 45px;
+  font-size: 14px;
+}
+
+/* REPORT CARDS */
+.report-card b {
+  font-size: 15px;
+}
+
+.report-card span {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ACCESSIBILITY */
+button,
+a,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #8aa8ff;
+  outline-offset: 3px;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 1100px) {
+  .page-wrap {
+    padding: 25px 22px 35px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .charts-grid,
+  .lower-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 800px) {
+  .sidebar {
+    transform: translateX(-100%);
+    width: 252px !important;
+  }
+
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .main-area,
+  .sidebar.collapsed ~ .main-area {
+    margin-left: 0;
+  }
+
+  .mobile-close,
+  .menu-btn {
+    display: grid;
+  }
+
+  .topbar {
+    height: auto;
+    min-height: 60px;
+    padding: 10px 15px;
+  }
+
+  .page-wrap {
+    padding: 22px 16px 30px;
+  }
+
+  .page-head h1 {
+    font-size: 25px;
+  }
+
+  .page-head p {
+    font-size: 14px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .charts-grid,
+  .lower-charts {
+    grid-template-columns: 1fr;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  .table-scroll table {
+    min-width: 720px;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+@media (max-width: 520px) {
+  body {
+    font-size: 14px;
+  }
+
+  .page-wrap {
+    padding: 18px 12px 25px;
+  }
+
+  .page-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .page-head h1 {
+    font-size: 23px;
+  }
+
+  .page-head p {
+    font-size: 13px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .stat-card {
+    min-height: 130px;
+    padding: 13px 11px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+
+  .stat-value {
+    font-size: 21px;
+    overflow-wrap: anywhere;
+  }
+
+  .stat-foot {
+    font-size: 11px;
+    flex-wrap: wrap;
+  }
+
+  .panel-head h3 {
+    font-size: 15px;
+  }
+
+  .panel-head p {
+    font-size: 12px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .toolbar-actions {
+    flex-wrap: wrap;
+  }
+
+  .search-field {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .table-scroll table {
+    min-width: 720px;
+  }
+
+  th {
+    font-size: 11px;
+    padding: 12px;
+  }
+
+  td {
+    font-size: 12px;
+    padding: 13px 12px;
+  }
+
+  .primary-btn {
+    min-height: 43px;
+    font-size: 13px;
+  }
+
+  .footer {
+    font-size: 11px;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* VERY SMALL MOBILE */
+@media (max-width: 360px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    min-height: auto;
+  }
+
+  .page-head h1 {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   HAREVENT DASHBOARD - READABLE COLOR THEME
+   Paste at the BOTTOM of src/styles.css
+========================================= */
+
+:root {
+  --primary: #087E8B;
+  --primary-dark: #066570;
+  --primary-light: #E3F4F5;
+
+  --sidebar-bg: #14283F;
+  --sidebar-hover: #233D59;
+  --sidebar-active: #087E8B;
+
+  --page-bg: #F3F6FA;
+  --card-bg: #FFFFFF;
+
+  --text-primary: #172B40;
+  --text-secondary: #536579;
+  --text-muted: #718096;
+
+  --border-color: #DCE4EC;
+
+  --success: #16834A;
+  --success-bg: #E5F5EB;
+
+  --warning: #A76508;
+  --warning-bg: #FFF3D9;
+
+  --danger: #C03939;
+  --danger-bg: #FCEAEA;
+
+  --info: #1769AA;
+  --info-bg: #E8F2FC;
+}
+
+/* Main page */
+body {
+  background: var(--page-bg) !important;
+  color: var(--text-primary) !important;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* Main content */
+main,
+.main-content,
+.dashboard-content,
+.page-content {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+/* Sidebar */
+aside,
+.sidebar {
+  background: var(--sidebar-bg) !important;
+  color: #FFFFFF !important;
+}
+
+aside a,
+.sidebar a,
+.sidebar button {
+  color: #E7EDF5 !important;
+}
+
+aside a:hover,
+.sidebar a:hover,
+.sidebar button:hover {
+  background: var(--sidebar-hover) !important;
+  color: #FFFFFF !important;
+}
+
+aside a.active,
+.sidebar a.active,
+.sidebar .active {
+  background: var(--sidebar-active) !important;
+  color: #FFFFFF !important;
+}
+
+/* Header and navigation */
+header,
+.topbar,
+.navbar {
+  background: #FFFFFF !important;
+  color: var(--text-primary) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary) !important;
+  font-weight: 700;
+}
+
+/* Normal text */
+p,
+label,
+span,
+small {
+  color: inherit;
+}
+
+/* Cards */
+.card,
+.stat-card,
+.dashboard-card,
+.chart-card,
+.panel {
+  background: var(--card-bg) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(20, 40, 63, 0.06);
+}
+
+/* Card descriptions */
+.card p,
+.stat-card p,
+.dashboard-card p {
+  color: var(--text-secondary) !important;
+}
+
+/* Buttons */
+button,
+.btn,
+.primary-button {
+  background: var(--primary);
+  color: #FFFFFF !important;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+button:hover,
+.btn:hover,
+.primary-button:hover {
+  background: var(--primary-dark);
+  color: #FFFFFF !important;
+}
+
+/* Secondary buttons */
+.secondary-button,
+button.secondary {
+  background: #E8EEF4 !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  background: #FFFFFF;
+  color: var(--text-primary);
+  border-collapse: collapse;
+}
+
+thead,
+th {
+  background: #EAF0F6 !important;
+  color: #263B50 !important;
+  font-weight: 700;
+}
+
+th,
+td {
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+}
+
+tbody tr:hover {
+  background: #F4F8FB !important;
+}
+
+/* Form fields */
+input,
+select,
+textarea {
+  background: #FFFFFF !important;
+  color: var(--text-primary) !important;
+  border: 1px solid #BBC9D7 !important;
+  border-radius: 7px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #78899B !important;
+  opacity: 1;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(8, 126, 139, 0.13);
+}
+
+/* Status labels */
+.status-active,
+.status-paid,
+.status-approved,
+.badge-success {
+  background: var(--success-bg) !important;
+  color: var(--success) !important;
+}
+
+.status-pending,
+.badge-warning {
+  background: var(--warning-bg) !important;
+  color: var(--warning) !important;
+}
+
+.status-rejected,
+.status-failed,
+.badge-danger {
+  background: var(--danger-bg) !important;
+  color: var(--danger) !important;
+}
+
+.status-info,
+.badge-info {
+  background: var(--info-bg) !important;
+  color: var(--info) !important;
+}
+
+/* Links */
+a {
+  color: var(--primary);
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* Icons */
+svg {
+  flex-shrink: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .main-content,
+  .dashboard-content,
+  .page-content {
+    padding: 14px !important;
+  }
+
+  .card,
+  .stat-card,
+  .dashboard-card {
+    padding: 14px !important;
+  }
+
+  table {
+    min-width: 600px;
+  }
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+  button,
+  .btn {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+
+  input,
+  select,
+  textarea {
+    width: 100%;
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   GLOBAL DASHBOARD TEXT READABILITY FIX
+   Dark text throughout the dashboard
+========================================== */
+
+:root {
+  --heading-color: #14283F;
+  --body-text-color: #26384B;
+  --secondary-text-color: #42546A;
+}
+
+/* Main dashboard text */
+main,
+.main-content,
+.dashboard-content,
+.page-content {
+  color: var(--body-text-color) !important;
+}
+
+/* All dashboard headings */
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6,
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.dashboard-content h1,
+.dashboard-content h2,
+.dashboard-content h3,
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  color: var(--heading-color) !important;
+  font-weight: 700 !important;
+}
+
+/* Dashboard card titles and metric headings */
+main .card-title,
+main .stat-title,
+main .stat-label,
+main .metric-title,
+main .metric-label,
+main .card h3,
+main .card h4,
+main .stat-card h3,
+main .stat-card h4,
+main .dashboard-card h3,
+main .dashboard-card h4 {
+  color: #14283F !important;
+  font-weight: 700 !important;
+}
+
+/* Fix light grey Tailwind text classes */
+main .text-gray-400,
+main .text-gray-500,
+main .text-gray-600,
+main .text-slate-400,
+main .text-slate-500,
+main .text-slate-600,
+main .text-zinc-400,
+main .text-zinc-500,
+main .text-muted,
+main .text-secondary {
+  color: #42546A !important;
+}
+
+/* Paragraphs and descriptions */
+main p,
+main label,
+main th,
+main td,
+.main-content p,
+.dashboard-content p,
+.page-content p {
+  color: #26384B;
+}
+
+/* Metric labels such as Total Influencers */
+main .stat-card p,
+main .stat-card span,
+main .metric-card p,
+main .metric-card span,
+main .dashboard-card p {
+  color: #26384B !important;
+  font-weight: 600;
+}
+
+/* Table headings */
+main thead th,
+main table th {
+  background: #E8EEF5 !important;
+  color: #14283F !important;
+  font-weight: 700 !important;
+}
+
+/* Table content */
+main tbody td,
+main table td {
+  color: #26384B !important;
+}
+
+/* Form labels */
+main label {
+  color: #14283F !important;
+  font-weight: 600;
+}
+
+/* Input text */
+main input,
+main select,
+main textarea {
+  color: #14283F !important;
+}
+
+/* Dashboard navigation text remains white */
+aside,
+aside a,
+aside button,
+.sidebar,
+.sidebar a,
+.sidebar button {
+  color: #FFFFFF !important;
+}
+
+/* Keep status colors readable */
+main .status-active,
+main .status-paid,
+main .status-approved {
+  color: #166534 !important;
+}
+
+main .status-pending {
+  color: #92400E !important;
+}
+
+main .status-rejected,
+main .status-failed {
+  color: #991B1B !important;
+}
+
+/* =========================================
+   DASHBOARD - DARK TEXT + FONT SIZE +2PX
+========================================= */
+
+/* Main dashboard text */
+body {
+  color: #172B40 !important;
+  font-size: 16px !important;
+}
+
+/* Dashboard headings */
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6,
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  color: #14283F !important;
+  font-weight: 700 !important;
+}
+
+/* All dashboard paragraph and label text */
+main p,
+main label,
+main th,
+main td,
+main small,
+main li,
+main .text-gray-400,
+main .text-gray-500,
+main .text-gray-600,
+main .text-slate-400,
+main .text-slate-500,
+main .text-slate-600 {
+  color: #263B50 !important;
+}
+
+/* Statistic cards - Total Influencers, Vendors etc. */
+.stat-card,
+.stat-card *,
+.dashboard-card,
+.dashboard-card *,
+.card,
+.card * {
+  color: #172B40 !important;
+}
+
+/* Statistic card titles */
+.stat-card p,
+.stat-card span,
+.stat-card h3,
+.stat-card h4,
+.dashboard-card p,
+.dashboard-card span,
+.card p,
+.card span {
+  color: #263B50 !important;
+  font-size: calc(1em + 2px) !important;
+  font-weight: 600 !important;
+}
+
+/* Main metric numbers */
+.stat-card h1,
+.stat-card h2,
+.stat-card .value,
+.stat-card .stat-value,
+.dashboard-card .value {
+  color: #14283F !important;
+  font-size: calc(1em + 2px) !important;
+  font-weight: 800 !important;
+}
+
+/* Tables */
+table th {
+  color: #14283F !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+}
+
+table td {
+  color: #263B50 !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+}
+
+/* Table headings and rows */
+thead {
+  background: #E8EEF4 !important;
+}
+
+tbody tr {
+  color: #263B50 !important;
+}
+
+/* Form labels */
+label {
+  color: #172B40 !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+/* Input text */
+input,
+select,
+textarea {
+  color: #172B40 !important;
+  font-size: 15px !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748B !important;
+  opacity: 1 !important;
+}
+
+/* Buttons */
+button,
+.btn {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+/* Navigation and links */
+main a {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Chart labels and legends */
+.recharts-text,
+.recharts-legend-item-text {
+  fill: #263B50 !important;
+  color: #263B50 !important;
+  font-size: 14px !important;
+}
+
+/* Status labels */
+.status-active,
+.status-paid,
+.status-approved,
+.status-pending,
+.status-rejected,
+.status-failed,
+.badge-success,
+.badge-warning,
+.badge-danger,
+.badge-info {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+/* Keep sidebar readable with white text */
+aside,
+.sidebar {
+  color: #FFFFFF !important;
+}
+
+aside *,
+.sidebar * {
+  color: #EAF0F6;
+}
+
+aside a.active,
+.sidebar a.active {
+  color: #FFFFFF !important;
+}
+
+/* Responsive font adjustments */
+@media (max-width: 768px) {
+  main p,
+  main label,
+  main td,
+  main th {
+    font-size: 14px !important;
+  }
+
+  main h1 {
+    font-size: 24px !important;
+  }
+
+  main h2 {
+    font-size: 21px !important;
+  }
+}
